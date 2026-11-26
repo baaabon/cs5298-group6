@@ -105,6 +105,6 @@ The first line of the snapshot encodes `version:chain ID:token:sender wallet:fir
 
 ## Verification scope
 
-The single-node experiment verified deployment, instance computation, authenticated voting by three test accounts, and publication after two matching votes. The transfers and block anchor were synthetic. The protocol relies on authorized accounts to submit computed results. Two signers using the same incomplete export can publish an incorrect summary. Live log ingestion, block finality verification, and invoice matching are outside the current implementation.
+The single-node experiment verified deployment, instance computation, authenticated voting by three test accounts, and publication after two matching votes. The transfers and block anchor were synthetic. The protocol relies on authorized accounts to submit computed results. Two signers using the same incomplete export can publish an incorrect summary. 
 
 Historical logs may contain <original-project-root-redacted> in place of an original local checkout path. Their execution output is preserved.
